@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Product Filter</title>
+    <link rel="stylesheet" href="./CSS/style.css">
+</head>
+<body>
+
+    <header>
+        <h1>🛍️ Product Store</h1>
+        <p>Find what you're looking for</p>
+    </header>
+
+    <div class="container">
+
+        <div class="search-bar">
+            <span>🔍</span>
+            <input type="text" id="search-input" placeholder="Search products...">
+        </div>
+
+        <div class="category-row">
+            <button class="cat-btn active" data-category="all">All</button>
+            <button class="cat-btn" data-category="electronics">⚡ Electronics</button>
+            <button class="cat-btn" data-category="clothing">👗 Clothing</button>
+            <button class="cat-btn" data-category="books">📚 Books</button>
+            <button class="cat-btn" data-category="sports">🏋️ Sports</button>
+        </div>
+
+        <div class="meta-row">
+            <p id="result-count"></p>
+        </div>
+
+        <div id="product-grid"></div>
+
+        <div id="no-result" class="hidden">
+            <span>🔭</span>
+            No products found. Try a different search!
+        </div>
+
+    </div>
+
+    <script src="./JS/script.js"></script>
+</body>
+</html>
